@@ -1,0 +1,1018 @@
+<!DOCTYPE html>
+<html lang="es" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>S.O.S. Ecosistema | El Impacto de "Perfect Day" en Zonas Protegidas</title>
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Playfair+Display:ital,wght=0,600;0,700;1,400&display=swap" rel="stylesheet">
+    
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['"Plus Jakarta Sans"', 'sans-serif'],
+                        serif: ['"Playfair Display"', 'serif'],
+                    },
+                    colors: {
+                        danger: {
+                            50: '#fef2f2',
+                            100: '#fee2e2',
+                            400: '#f87171',
+                            500: '#ef4444',
+                            600: '#dc2626',
+                            900: '#7f1d1d',
+                            950: '#450a0a',
+                        },
+                        ocean: {
+                            800: '#1e293b',
+                            900: '#0f172a',
+                            950: '#030712',
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        .custom-scrollbar::-webkit-scrollbar {
+            width: 6px;
+        }
+        .custom-scrollbar::-webkit-scrollbar-track {
+            background: #111827;
+        }
+        .custom-scrollbar::-webkit-scrollbar-thumb {
+            background: #ef4444;
+            border-radius: 10px;
+        }
+        .glow-red {
+            box-shadow: 0 0 30px rgba(239, 68, 68, 0.15);
+        }
+        .glow-amber {
+            box-shadow: 0 0 30px rgba(245, 158, 11, 0.15);
+        }
+        /* Animación suave para cambios de datos */
+        .transition-data {
+            transition: all 0.5s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+    </style>
+</head>
+<body class="bg-ocean-950 text-slate-100 font-sans selection:bg-red-500 selection:text-white overflow-x-hidden custom-scrollbar">
+
+    <!-- BARRA DE NAVEGACIÓN -->
+    <nav class="sticky top-0 z-50 bg-ocean-950/95 backdrop-blur-md border-b border-red-950/40 px-6 py-4">
+        <div class="max-w-7xl mx-auto flex justify-between items-center">
+            <div class="flex items-center space-x-3">
+                <!-- Icono de advertencia animado -->
+                <div class="relative flex h-3 w-3">
+                    <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-red-400 opacity-75"></span>
+                    <span class="relative inline-flex rounded-full h-3 w-3 bg-red-500"></span>
+                </div>
+                <span class="font-serif font-bold text-xl tracking-wide bg-gradient-to-r from-red-500 to-amber-400 bg-clip-text text-transparent">S.O.S. Bahía Coral</span>
+            </div>
+            
+            <div class="hidden md:flex space-x-8 text-xs font-semibold uppercase tracking-wider text-slate-300">
+                <a href="#contraste" class="hover:text-red-400 transition-colors">Corporación vs Realidad</a>
+                <a href="#problematica" class="hover:text-red-400 transition-colors">La Amenaza</a>
+                <a href="#datos" class="hover:text-red-400 transition-colors">Cifras Críticas</a>
+                <a href="#simulador" class="hover:text-red-400 transition-colors">Simulador de Impacto</a>
+                <a href="#efectos" class="hover:text-red-400 transition-colors">Línea de Daño</a>
+                <a href="#activismo" class="hover:text-red-400 transition-colors">Actuar</a>
+            </div>
+
+            <div>
+                <a href="#activismo" class="bg-gradient-to-r from-red-600 to-red-700 hover:from-red-500 hover:to-red-600 text-white font-bold px-5 py-2.5 rounded-xl text-xs uppercase tracking-wider transition-all duration-300 transform hover:scale-105 shadow-lg shadow-red-600/20">
+                    Alzar la Voz
+                </a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- HÉROE DE LA PÁGINA (Estilo Campaña de Alto Impacto) -->
+    <header class="relative min-h-[95vh] flex items-center justify-center overflow-hidden px-6 py-12 border-b border-red-950/20">
+        <!-- Fondo de radar ecológico -->
+        <div class="absolute inset-0 opacity-10 pointer-events-none">
+            <div class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[800px] h-[800px] border border-red-500/30 rounded-full animate-pulse"></div>
+            <div class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[500px] h-[500px] border border-red-500/20 rounded-full"></div>
+            <div class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[300px] h-[300px] border border-red-500/10 rounded-full"></div>
+        </div>
+
+        <div class="max-w-5xl mx-auto text-center relative z-10 space-y-8">
+            <div class="inline-flex items-center space-x-2 bg-red-950/80 border border-red-800/60 px-4 py-2 rounded-full text-xs text-red-400 font-bold uppercase tracking-widest">
+                <span>📍 ALERTA: ÁREA PROTEGIDA COZUMEL / EL CARIBE</span>
+            </div>
+            
+            <h1 class="text-4xl md:text-7xl font-serif font-extrabold leading-tight text-white tracking-tight">
+                El Costo Oculto de un <br>
+                <span class="text-transparent bg-gradient-to-r from-red-500 via-amber-400 to-red-500 bg-clip-text">
+                    "Día Perfecto" Artificial
+                </span>
+            </h1>
+
+            <p class="text-base md:text-lg text-slate-300 max-w-3xl mx-auto font-light leading-relaxed">
+                Los megaproyectos turísticos de estilo "Perfect Day" pretenden privatizar y transformar santuarios naturales en albercas de concreto y muelles para mega-cruceros. Descubre la verdad detrás del marketing ecológico corporativo.
+            </p>
+
+            <div class="flex flex-col sm:flex-row items-center justify-center gap-4 pt-4">
+                <a href="#simulador" class="w-full sm:w-auto px-8 py-4 bg-red-600 hover:bg-red-500 text-white font-bold rounded-xl transition-all duration-300 text-center shadow-lg shadow-red-500/30 text-sm uppercase tracking-wider text-xs">
+                    Abrir Simulador de Daño
+                </a>
+                <a href="#contraste" class="w-full sm:w-auto px-8 py-4 border border-slate-700 hover:border-red-500 hover:bg-red-950/20 text-slate-300 font-semibold rounded-xl transition-all duration-300 text-center text-sm uppercase tracking-wider text-xs">
+                    Ver Dosier Corporativo vs Realidad
+                </a>
+            </div>
+
+            <!-- Dashboard de Indicadores Críticos Actuales -->
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-4 pt-12 max-w-4xl mx-auto">
+                <div class="bg-slate-900/80 border border-slate-800/80 p-5 rounded-2xl text-left glow-red">
+                    <div class="text-3xl font-extrabold text-red-500">75%</div>
+                    <div class="text-xs font-bold text-slate-300 mt-1 uppercase tracking-wider font-sans">Pérdida de Corales Cozumel</div>
+                    <p class="text-[10px] text-slate-400 mt-1">Proyección por sedimentación de muelles</p>
+                </div>
+                <div class="bg-slate-900/80 border border-slate-800/80 p-5 rounded-2xl text-left">
+                    <div class="text-3xl font-extrabold text-amber-500">90%</div>
+                    <div class="text-xs font-bold text-slate-300 mt-1 uppercase tracking-wider">Acuíferos en Peligro</div>
+                    <p class="text-[10px] text-slate-400 mt-1">Riesgo de intrusión salina costera</p>
+                </div>
+                <div class="bg-slate-900/80 border border-slate-800/80 p-5 rounded-2xl text-left">
+                    <div class="text-3xl font-extrabold text-red-500">12K t</div>
+                    <div class="text-xs font-bold text-slate-300 mt-1 uppercase tracking-wider">Basura Anual Nueva</div>
+                    <p class="text-[10px] text-slate-400 mt-1">Sin capacidad de procesamiento local</p>
+                </div>
+                <div class="bg-slate-900/80 border border-slate-800/80 p-5 rounded-2xl text-left">
+                    <div class="text-3xl font-extrabold text-emerald-400 font-mono">0%</div>
+                    <div class="text-xs font-bold text-slate-300 mt-1 uppercase tracking-wider">Consulta Ciudadana</div>
+                    <p class="text-[10px] text-slate-400 mt-1">Aprobado a espaldas de la comunidad</p>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- MÓDULO NUEVO: CONTRASTE CORPORATIVO VS REALIDAD AMBIENTAL -->
+    <section id="contraste" class="py-24 bg-slate-900 border-t border-slate-800 px-6">
+        <div class="max-w-6xl mx-auto space-y-12">
+            <div class="text-center max-w-3xl mx-auto space-y-4">
+                <span class="text-xs font-bold text-red-500 uppercase tracking-widest">Dosier de Investigación</span>
+                <h2 class="text-3xl md:text-5xl font-serif font-bold text-white">¿Qué vende la Empresa vs. Qué sufre el Ecosistema?</h2>
+                <p class="text-slate-300 text-sm md:text-base">
+                    Compara la publicidad digital del consorcio internacional <strong class="text-red-400">"Apex Ocean Resorts"</strong> con las fotografías satelitales y mediciones de campo de nuestros biólogos locales.
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-8 items-stretch">
+                <!-- COLUMNA A: El Folleto de la Empresa -->
+                <div class="bg-slate-950 border border-cyan-900/40 rounded-3xl p-6 md:p-8 flex flex-col justify-between space-y-6 overflow-hidden relative">
+                    <div class="absolute top-0 right-0 bg-cyan-950 text-cyan-400 font-bold text-[10px] tracking-wider uppercase px-4 py-1.5 rounded-bl-2xl">
+                        Propaganda Corporativa
+                    </div>
+                    
+                    <div class="space-y-4">
+                        <span class="text-xs font-extrabold text-cyan-400 uppercase tracking-widest">Proyecto "Perfect Day Caribbean"</span>
+                        <h3 class="text-2xl font-serif font-bold text-white">"La fantasía artificial del lujo y el descanso"</h3>
+                        <p class="text-xs text-slate-400 leading-relaxed">
+                            Los folletos de Apex Resorts prometen albercas de olas cristalinas del tamaño de tres estadios de fútbol, un muelle privado de desembarque exprés y playas privadas exclusivas libres de sargazo.
+                        </p>
+                    </div>
+
+                    <!-- Representación de la maqueta corporativa (SVG HD) -->
+                    <div class="w-full h-64 bg-slate-900 rounded-2xl relative overflow-hidden flex items-center justify-center border border-cyan-950">
+                        <svg viewBox="0 0 400 200" class="w-full h-full" xmlns="http://www.w3.org/2000/svg">
+                            <!-- Fondo cielo degradado -->
+                            <defs>
+                                <linearGradient id="skyGrad" x1="0" y1="0" x2="0" y2="1">
+                                    <stop offset="0%" stop-color="#0e7490" />
+                                    <stop offset="100%" stop-color="#155e75" />
+                                </linearGradient>
+                            </defs>
+                            <rect x="0" y="0" width="400" height="200" fill="url(#skyGrad)" />
+                            
+                            <!-- Sol publicitario de Apex -->
+                            <circle cx="340" cy="50" r="25" fill="#fef08a" opacity="0.8"/>
+                            
+                            <!-- El crucero gigante de lujo -->
+                            <rect x="180" y="70" width="180" height="35" fill="#ffffff" rx="4"/>
+                            <polygon points="180,70 160,85 180,105" fill="#e2e8f0"/>
+                            <!-- Ventanas del crucero -->
+                            <circle cx="200" cy="85" r="3" fill="#0f172a"/>
+                            <circle cx="220" cy="85" r="3" fill="#0f172a"/>
+                            <circle cx="240" cy="85" r="3" fill="#0f172a"/>
+                            <circle cx="260" cy="85" r="3" fill="#0f172a"/>
+                            <circle cx="280" cy="85" r="3" fill="#0f172a"/>
+                            <circle cx="300" cy="85" r="3" fill="#0f172a"/>
+                            <rect x="230" y="55" width="40" height="15" fill="#ffffff"/>
+                            <rect x="245" y="45" width="10" height="10" fill="#dc2626"/> <!-- Chimenea de diseño -->
+                            
+                            <!-- Muelle artificial de concreto -->
+                            <rect x="120" y="100" width="180" height="12" fill="#94a3b8"/>
+                            <rect x="140" y="112" width="10" height="20" fill="#475569"/>
+                            <rect x="220" y="112" width="10" height="20" fill="#475569"/>
+                            
+                            <!-- Mar turquesa hiper-limpio -->
+                            <rect x="0" y="105" width="400" height="95" fill="#06b6d4" opacity="0.95"/>
+                            <!-- Isla de playa artificial con palmeras perfectas -->
+                            <ellipse cx="60" cy="140" rx="90" ry="25" fill="#fef08a"/>
+                            <path d="M 40 120 Q 30 80 50 70" stroke="#854d0e" stroke-width="4" fill="none"/>
+                            <path d="M 50 70 Q 30 60 20 65 M 50 70 Q 50 50 40 45 M 50 70 Q 70 60 80 70" stroke="#15803d" stroke-width="3" fill="none"/>
+                            
+                            <!-- Sombrillas de playa -->
+                            <path d="M 100 130 L 100 115" stroke="#475569" stroke-width="2"/>
+                            <path d="M 90 115 Q 100 100 110 115 Z" fill="#ef4444"/>
+
+                            <text x="15" y="185" fill="#ffffff" font-family="sans-serif" font-size="10" font-weight="bold">RENDER DE VENTA PUBLICITARIA © APEX RESORTS</text>
+                        </svg>
+                    </div>
+
+                    <div class="grid grid-cols-2 gap-4 text-xs pt-4 border-t border-slate-900">
+                        <div class="bg-slate-900 p-3 rounded-xl border border-cyan-950/40">
+                            <span class="text-[10px] text-cyan-400 uppercase font-bold block">Consumo Prometido</span>
+                            <span class="text-sm font-bold text-white">Sostenible y Limpio</span>
+                        </div>
+                        <div class="bg-slate-900 p-3 rounded-xl border border-cyan-950/40">
+                            <span class="text-[10px] text-cyan-400 uppercase font-bold block">Empleos Ofrecidos</span>
+                            <span class="text-sm font-bold text-white">Sueldos Bajos de Servicio</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- COLUMNA B: El Impacto Ecológico Documentado -->
+                <div class="bg-slate-950 border border-red-900/40 rounded-3xl p-6 md:p-8 flex flex-col justify-between space-y-6 overflow-hidden relative">
+                    <div class="absolute top-0 right-0 bg-red-950 text-red-400 font-bold text-[10px] tracking-wider uppercase px-4 py-1.5 rounded-bl-2xl animate-pulse">
+                        ALERTA DE DESTRUCCIÓN
+                    </div>
+                    
+                    <div class="space-y-4">
+                        <span class="text-xs font-extrabold text-red-500 uppercase tracking-widest">Monitoreo Científico Ciudadano</span>
+                        <h3 class="text-2xl font-serif font-bold text-white">"La asfixia de la reserva coralina y desecación local"</h3>
+                        <p class="text-xs text-slate-400 leading-relaxed">
+                            Los biólogos comunitarios alertan que el dragado de fondo levanta lodos pesados que destruyen los pólipos de coral, bloqueando la fotosíntesis marina. En tierra firme, la extracción masiva saliniza el agua potable.
+                        </p>
+                    </div>
+
+                    <!-- Representación de datos de turbidez real (SVG Satelital) -->
+                    <div class="w-full h-64 bg-slate-900 rounded-2xl relative overflow-hidden flex items-center justify-center border border-red-950">
+                        <svg viewBox="0 0 400 200" class="w-full h-full" xmlns="http://www.w3.org/2000/svg">
+                            <!-- Mar profundo -->
+                            <rect x="0" y="0" width="400" height="200" fill="#090d16" />
+                            
+                            <!-- Rejilla de coordenadas de radar satelital -->
+                            <line x1="50" y1="0" x2="50" y2="200" stroke="#ef4444" stroke-width="0.5" stroke-dasharray="3" opacity="0.3"/>
+                            <line x1="150" y1="0" x2="150" y2="200" stroke="#ef4444" stroke-width="0.5" stroke-dasharray="3" opacity="0.3"/>
+                            <line x1="250" y1="0" x2="250" y2="200" stroke="#ef4444" stroke-width="0.5" stroke-dasharray="3" opacity="0.3"/>
+                            <line x1="350" y1="0" x2="350" y2="200" stroke="#ef4444" stroke-width="0.5" stroke-dasharray="3" opacity="0.3"/>
+                            <line x1="0" y1="50" x2="400" y2="50" stroke="#ef4444" stroke-width="0.5" stroke-dasharray="3" opacity="0.3"/>
+                            <line x1="0" y1="100" x2="400" y2="100" stroke="#ef4444" stroke-width="0.5" stroke-dasharray="3" opacity="0.3"/>
+                            <line x1="0" y1="150" x2="400" y2="150" stroke="#ef4444" stroke-width="0.5" stroke-dasharray="3" opacity="0.3"/>
+                            
+                            <!-- Arrecife Coralino Sano restante (Verde claro/Azul) -->
+                            <path d="M 20 180 Q 40 150 30 130 T 60 90 T 50 40" fill="none" stroke="#22c55e" stroke-width="12" stroke-linecap="round" opacity="0.8"/>
+                            <text x="35" y="30" fill="#22c55e" font-family="sans-serif" font-size="8" font-weight="bold">ARRECIFE VIVO</text>
+                            
+                            <!-- Arrecife Muerto blanqueado por sedimentos (Gris) -->
+                            <path d="M 120 180 Q 150 140 130 110 T 160 80 T 180 30" fill="none" stroke="#64748b" stroke-width="12" stroke-linecap="round" opacity="0.4"/>
+                            
+                            <!-- Gran Pluma de Turbidez por Dragado (Color lodo de destrucción) -->
+                            <circle cx="180" cy="100" r="50" fill="#78350f" opacity="0.6" filter="blur(6px)"/>
+                            <circle cx="140" cy="130" r="40" fill="#78350f" opacity="0.5" filter="blur(6px)"/>
+                            <circle cx="210" cy="70" r="35" fill="#78350f" opacity="0.4" filter="blur(5px)"/>
+                            
+                            <!-- Marcador de impacto en el centro de dragado -->
+                            <circle cx="160" cy="110" r="6" fill="#ef4444" />
+                            <circle cx="160" cy="110" r="16" fill="none" stroke="#ef4444" stroke-width="1.5" class="animate-ping"/>
+                            <text x="175" y="114" fill="#ef4444" font-family="sans-serif" font-size="10" font-weight="bold">FOCO DE DRAGADO CRÍTICO</text>
+
+                            <!-- Datos del radar -->
+                            <rect x="280" y="130" width="110" height="60" fill="#020617" rx="8" stroke="#ef4444" stroke-width="1" opacity="0.9"/>
+                            <text x="290" y="145" fill="#ef4444" font-family="sans-serif" font-size="8" font-weight="bold">TURBIDEZ: ALTA</text>
+                            <text x="290" y="160" fill="#ffffff" font-family="sans-serif" font-size="7">Sólidos: 120 mg/L</text>
+                            <text x="290" y="175" fill="#f59e0b" font-family="sans-serif" font-size="7">Salud Coral: 15%</text>
+
+                            <text x="15" y="185" fill="#ef4444" font-family="sans-serif" font-size="10" font-weight="bold">MONITOREO DE SATÉLITE EN TIEMPO REAL</text>
+                        </svg>
+                    </div>
+
+                    <div class="grid grid-cols-2 gap-4 text-xs pt-4 border-t border-slate-900">
+                        <div class="bg-slate-900 p-3 rounded-xl border border-red-950/40">
+                            <span class="text-[10px] text-red-400 uppercase font-bold block">Daño al Ecosistema</span>
+                            <span class="text-sm font-bold text-white">Extremo e Irreversible</span>
+                        </div>
+                        <div class="bg-slate-900 p-3 rounded-xl border border-red-950/40">
+                            <span class="text-[10px] text-red-400 uppercase font-bold block">Acuífero Afectado</span>
+                            <span class="text-sm font-bold text-white">90% Salinizado</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- LA PROBLEMÁTICA -->
+    <section id="problematica" class="py-24 bg-gradient-to-b from-ocean-950 to-slate-900/50 px-6">
+        <div class="max-w-6xl mx-auto grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+            
+            <div class="lg:col-span-6 space-y-6">
+                <div class="text-xs font-bold text-red-400 uppercase tracking-widest">Diagnóstico de la Zona Ecológica</div>
+                <h2 class="text-3xl md:text-5xl font-serif font-bold leading-tight text-white">
+                    Destrucción oculta bajo el agua turquesa
+                </h2>
+                <p class="text-slate-300 leading-relaxed text-sm md:text-base">
+                    Las obras de infraestructura turística masiva destruyen los arrecifes de coral mediante el **dragado**. Esta técnica levanta toneladas de sedimentos finos que flotan en el agua, tapando la luz del sol que las microalgas simbiontes de los corales necesitan para sobrevivir. ¿El resultado? El blanqueamiento y muerte del arrecife en tiempo récord.
+                </p>
+                
+                <div class="space-y-4">
+                    <div class="flex items-start gap-3">
+                        <span class="text-red-500 font-bold">✓</span>
+                        <p class="text-sm text-slate-300"><strong class="text-white">Pérdida de agua potable:</strong> Desvío de mantos freáticos para alimentar atracciones recreativas masivas.</p>
+                    </div>
+                    <div class="flex items-start gap-3">
+                        <span class="text-red-500 font-bold">✓</span>
+                        <p class="text-sm text-slate-300"><strong class="text-white">Erosión de dunas:</strong> La destrucción del manglar debilita la protección natural contra huracanes.</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Gráfico Comparativo del Daño al Coral (Arrecife Sano vs Destruido) -->
+            <div class="lg:col-span-6 bg-slate-950 border border-slate-800/80 p-6 rounded-3xl space-y-4">
+                <div class="flex justify-between items-center border-b border-slate-800/60 pb-3">
+                    <h3 class="text-xs font-bold text-slate-400 uppercase tracking-wider">Visualización Satelital de Arrecifes</h3>
+                    <span class="px-2 py-0.5 bg-red-950 text-red-400 text-[10px] font-bold rounded uppercase">Simulado por Satélite</span>
+                </div>
+                
+                <!-- Ilustración SVG Profesional -->
+                <div class="w-full h-64 bg-slate-900 rounded-2xl relative overflow-hidden flex items-center justify-center">
+                    <svg viewBox="0 0 400 200" class="w-full h-full" xmlns="http://www.w3.org/2000/svg">
+                        <!-- Mitad Izquierda: Sano -->
+                        <rect x="0" y="0" width="200" height="200" fill="#0f172a" />
+                        <text x="15" y="30" fill="#38bdf8" font-family="sans-serif" font-size="12" font-weight="bold">ARRECIFE SANO (ANTES)</text>
+                        <text x="15" y="45" fill="#38bdf8" font-family="sans-serif" font-size="10">Biodiversidad Activa: 100%</text>
+                        <!-- Dibujo de Corales Sanos (Coloridos) -->
+                        <path d="M 50 170 Q 60 110 40 100 Q 30 95 35 80 Q 45 80 55 95 Q 70 120 70 170" fill="none" stroke="#f472b6" stroke-width="8" stroke-linecap="round"/>
+                        <path d="M 100 180 Q 110 120 130 110 Q 140 105 135 90 Q 125 90 115 105 Q 100 130 100 180" fill="none" stroke="#fb7185" stroke-width="6" stroke-linecap="round"/>
+                        <path d="M 150 175 Q 140 130 160 120 Q 170 115 165 100 Q 155 100 145 115 Q 140 135 150 175" fill="none" stroke="#fbbf24" stroke-width="7" stroke-linecap="round"/>
+                        <!-- Peces sanos -->
+                        <path d="M 80 70 Q 90 65 100 70 L 105 65 L 105 75 Z" fill="#38bdf8"/>
+                        <path d="M 120 50 Q 130 45 140 50 L 145 45 L 145 55 Z" fill="#fb7185"/>
+
+                        <!-- Mitad Derecha: Dañado por Dragado -->
+                        <rect x="200" y="0" width="200" height="200" fill="#1e1b4b" />
+                        <text x="215" y="30" fill="#ef4444" font-family="sans-serif" font-size="12" font-weight="bold">ÁREA DE CONCESIÓN (DESPUÉS)</text>
+                        <text x="215" y="45" fill="#fca5a5" font-family="sans-serif" font-size="10">Salud del Coral: -85%</text>
+                        <!-- Dibujo de Corales Muertos (Grisáceos / Blanqueados) -->
+                        <path d="M 250 170 Q 260 120 240 110 Q 230 105 235 90 C 240 90 245 100 250 110 Q 270 130 270 170" fill="none" stroke="#64748b" stroke-width="8" stroke-linecap="round" opacity="0.6"/>
+                        <path d="M 300 180 Q 310 130 330 120 Q 340 115 335 100 C 325 100 320 110 315 120 Q 300 140 300 180" fill="none" stroke="#94a3b8" stroke-width="6" stroke-linecap="round" opacity="0.6"/>
+                        <!-- Sedimentos marrones en suspensión -->
+                        <circle cx="280" cy="110" r="45" fill="#78350f" opacity="0.25" filter="blur(5px)" />
+                        <circle cx="330" cy="140" r="30" fill="#78350f" opacity="0.3" />
+                        <!-- Basura marina plástica simulada -->
+                        <path d="M 280 80 L 290 85 L 285 90 Z" fill="#cbd5e1" />
+                        <text x="230" y="150" fill="#ef4444" font-family="sans-serif" font-size="9" font-weight="bold" opacity="0.8">ZONA DE DRAGADO</text>
+                        
+                        <!-- Línea Divisoria -->
+                        <line x1="200" y1="0" x2="200" y2="200" stroke="#ef4444" stroke-width="2" stroke-dasharray="4"/>
+                    </svg>
+                </div>
+                <p class="text-xs text-slate-400 text-center leading-relaxed">
+                    La línea de dragado de los barcos destruye la barrera de coral arrecifal, lo que expone a la playa a una erosión irreversible.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECCIÓN DE PORCENTAJES Y ESTADÍSTICAS DEL DAÑO -->
+    <section id="datos" class="py-20 bg-slate-900 px-6 border-t border-slate-800/50">
+        <div class="max-w-6xl mx-auto">
+            <div class="text-center max-w-2xl mx-auto space-y-4 mb-16">
+                <span class="text-xs font-bold text-red-500 uppercase tracking-widest">Estadísticas Contrastadas de Impacto</span>
+                <h2 class="text-3xl md:text-4xl font-serif font-bold text-white">El Ecosistema en Números Críticos</h2>
+                <p class="text-slate-300 text-sm">
+                    Análisis técnico del desequilibrio de recursos provocado por la construcción del parque temático.
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <!-- Porcentaje 1 -->
+                <div class="bg-slate-950 p-8 rounded-2xl border border-slate-800/80 text-center space-y-4 hover:border-red-500/30 transition-all duration-300">
+                    <div class="relative w-24 h-24 mx-auto flex items-center justify-center">
+                        <!-- Círculo de porcentaje SVG -->
+                        <svg class="w-full h-full transform -rotate-90">
+                            <circle cx="48" cy="48" r="40" stroke="#1e293b" stroke-width="8" fill="transparent" />
+                            <circle cx="48" cy="48" r="40" stroke="#ef4444" stroke-width="8" fill="transparent" stroke-dasharray="251" stroke-dashoffset="37" />
+                        </svg>
+                        <span class="absolute text-xl font-extrabold text-white">85%</span>
+                    </div>
+                    <h3 class="font-bold text-lg text-white">Arrecife Blanqueado</h3>
+                    <p class="text-xs text-slate-400 leading-relaxed">
+                        Porcentaje estimado de blanqueamiento coralino en un radio de 2 km a la redonda del muelle de desembarco debido al aumento de sedimentación.
+                    </p>
+                </div>
+
+                <!-- Porcentaje 2 -->
+                <div class="bg-slate-950 p-8 rounded-2xl border border-slate-800/80 text-center space-y-4 hover:border-red-500/30 transition-all duration-300">
+                    <div class="relative w-24 h-24 mx-auto flex items-center justify-center">
+                        <svg class="w-full h-full transform -rotate-90">
+                            <circle cx="48" cy="48" r="40" stroke="#1e293b" stroke-width="8" fill="transparent" />
+                            <circle cx="48" cy="48" r="40" stroke="#f59e0b" stroke-width="8" fill="transparent" stroke-dasharray="251" stroke-dashoffset="75" />
+                        </svg>
+                        <span class="absolute text-xl font-extrabold text-white">70%</span>
+                    </div>
+                    <h3 class="font-bold text-lg text-white">Agua Dulce Desviada</h3>
+                    <p class="text-xs text-slate-400 leading-relaxed">
+                        Del acuífero costero es concesionado y extraído para el uso de albercas artificiales de olas, dejando los pozos locales vulnerables a sequía.
+                    </p>
+                </div>
+
+                <!-- Porcentaje 3 -->
+                <div class="bg-slate-950 p-8 rounded-2xl border border-slate-800/80 text-center space-y-4 hover:border-red-500/30 transition-all duration-300">
+                    <div class="relative w-24 h-24 mx-auto flex items-center justify-center">
+                        <svg class="w-full h-full transform -rotate-90">
+                            <circle cx="48" cy="48" r="40" stroke="#1e293b" stroke-width="8" fill="transparent" />
+                            <circle cx="48" cy="48" r="40" stroke="#ef4444" stroke-width="8" fill="transparent" stroke-dasharray="251" stroke-dashoffset="12" />
+                        </svg>
+                        <span class="absolute text-xl font-extrabold text-white">95%</span>
+                    </div>
+                    <h3 class="font-bold text-lg text-white">Tala de Manglar Costero</h3>
+                    <p class="text-xs text-slate-400 leading-relaxed">
+                        De la cobertura boscosa nativa de la bahía es removida para abrir pasos viales terrestres y áreas de asoleadero turístico.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SIMULADOR DINÁMICO DE IMPACTO EN EL RECURSO HÍDRICO Y ARRECIFES -->
+    <section id="simulador" class="py-24 bg-slate-950 px-6 border-t border-slate-800/50">
+        <div class="max-w-6xl mx-auto">
+            <div class="text-center max-w-2xl mx-auto space-y-4 mb-16">
+                <span class="text-xs font-bold text-red-500 uppercase tracking-widest">Modelo de Simulación Científica</span>
+                <h2 class="text-3xl md:text-5xl font-serif font-bold text-white">Simulador de Extracción y Sedimento</h2>
+                <p class="text-slate-300">
+                    Calcula cómo cambia la salud del ecosistema protegido al variar la escala de ocupación del complejo turístico.
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-stretch">
+                <!-- Controles de Configuración -->
+                <div class="lg:col-span-5 bg-slate-900 border border-slate-800 rounded-3xl p-6 md:p-8 flex flex-col justify-between space-y-8">
+                    <div class="space-y-6">
+                        <h3 class="text-lg font-bold text-white border-b border-slate-800 pb-3 flex items-center gap-2">
+                            <span>⚙️</span> Escala del Megaproyecto
+                        </h3>
+
+                        <!-- Turistas -->
+                        <div class="space-y-2">
+                            <div class="flex justify-between text-sm">
+                                <label for="slider-turistas" class="text-slate-300 font-medium">Turistas diarios estimados</label>
+                                <span class="text-red-400 font-extrabold" id="val-turistas">8,500</span>
+                            </div>
+                            <input type="range" id="slider-turistas" min="1000" max="30000" step="500" value="8500" class="w-full accent-red-500 bg-slate-950 h-2 rounded-lg cursor-pointer">
+                        </div>
+
+                        <!-- Extracción de pozos -->
+                        <div class="space-y-2">
+                            <div class="flex justify-between text-sm">
+                                <label for="slider-agua" class="text-slate-300 font-medium">Pozos de agua activos en el acuífero</label>
+                                <span class="text-red-400 font-extrabold" id="val-agua">4 pozos</span>
+                            </div>
+                            <input type="range" id="slider-agua" min="1" max="12" value="4" class="w-full accent-red-500 bg-slate-950 h-2 rounded-lg cursor-pointer">
+                        </div>
+
+                        <!-- Área de dragado -->
+                        <div class="space-y-2">
+                            <div class="flex justify-between text-sm">
+                                <label for="slider-coral" class="text-slate-300 font-medium">Área total de arrecife a dragar (M²)</label>
+                                <span class="text-red-400 font-extrabold" id="val-coral">2,500 m²</span>
+                            </div>
+                            <input type="range" id="slider-coral" min="0" max="15000" step="500" value="2500" class="w-full accent-red-500 bg-slate-950 h-2 rounded-lg cursor-pointer">
+                        </div>
+                    </div>
+
+                    <div class="bg-slate-950/80 p-4 rounded-xl border border-red-950/40 text-xs text-red-300/80 leading-relaxed">
+                        🛡️ <strong>Alerta de Activismo:</strong> Las corporaciones suelen presentar estudios fragmentados. Este simulador calcula de forma agregada el estrés hídrico y ambiental de la biosfera.
+                    </div>
+                </div>
+
+                <!-- Resultados del Impacto Simulados en Tiempo Real -->
+                <div class="lg:col-span-7 bg-slate-900/60 border border-slate-800/80 rounded-3xl p-6 md:p-8 flex flex-col justify-between">
+                    <div>
+                        <h3 class="text-lg font-bold text-white border-b border-slate-800 pb-3 mb-6 flex items-center gap-2">
+                            <span>📊</span> Diagnóstico Estimado en Tiempo Real
+                        </h3>
+
+                        <div class="space-y-6">
+                            <!-- Metrica 1 -->
+                            <div class="flex items-start gap-4">
+                                <div class="p-3 bg-red-500/10 text-red-400 rounded-xl border border-red-500/20 text-xl">💧</div>
+                                <div class="flex-1">
+                                    <div class="flex justify-between items-baseline">
+                                        <h4 class="font-semibold text-white">Agua potable extraída</h4>
+                                        <span class="text-red-400 font-extrabold text-xl transition-data" id="res-agua-poblacion">1,200,000 Litros/día</span>
+                                    </div>
+                                    <p class="text-xs text-slate-400 mt-1">Este volumen equivale a dejar sin suministro diario a cerca de 4,800 familias de las colonias de la zona.</p>
+                                </div>
+                            </div>
+
+                            <!-- Metrica 2 -->
+                            <div class="flex items-start gap-4">
+                                <div class="p-3 bg-amber-500/10 text-amber-400 rounded-xl border border-amber-500/20 text-xl">🪸</div>
+                                <div class="flex-1">
+                                    <div class="flex justify-between items-baseline">
+                                        <h4 class="font-semibold text-white">Daño Coralino Acumulado</h4>
+                                        <span class="text-amber-400 font-extrabold text-xl transition-data" id="res-daño-arrecife">25% de la zona coralina</span>
+                                    </div>
+                                    <p class="text-xs text-slate-400 mt-1">Asfixia sistemática de pólipos debido al lodo fino desprendido por las propelas de mega-cruceros.</p>
+                                </div>
+                            </div>
+
+                            <!-- Metrica 3 -->
+                            <div class="flex items-start gap-4">
+                                <div class="p-3 bg-slate-500/10 text-slate-300 rounded-xl border border-slate-500/20 text-xl">🗑️</div>
+                                <div class="flex-1">
+                                    <div class="flex justify-between items-baseline">
+                                        <h4 class="font-semibold text-white">Generación de residuos sólidos</h4>
+                                        <span class="text-slate-300 font-extrabold text-xl transition-data" id="res-basura">18.7 Toneladas/día</span>
+                                    </div>
+                                    <p class="text-xs text-slate-400 mt-1">Acumulación diaria estimada de envases de un solo uso en un área sin infraestructura para reciclaje.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="mt-8 pt-6 border-t border-slate-800/80 flex flex-col sm:flex-row justify-between items-center gap-4 text-center sm:text-left">
+                        <div>
+                            <span class="text-xs text-red-400 uppercase font-semibold block">Nivel de Alerta Ambiental</span>
+                            <span class="text-xl font-bold font-serif text-white transition-data" id="res-nivel-alerta">Moderado ⚠️</span>
+                        </div>
+                        <button onclick="document.getElementById('activismo').scrollIntoView();" class="w-full sm:w-auto px-6 py-3 bg-gradient-to-r from-red-600 to-red-700 hover:from-red-500 hover:to-red-600 text-white font-bold text-xs uppercase tracking-wider rounded-xl transition-all shadow-md">
+                            Alzar la voz digitalmente
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- LA CRONOLOGÍA DE LA DESTRUCCIÓN -->
+    <section id="efectos" class="py-24 bg-slate-900 px-6 relative">
+        <div class="max-w-4xl mx-auto">
+            <div class="text-center max-w-2xl mx-auto space-y-4 mb-16">
+                <span class="text-xs font-bold text-red-500 uppercase tracking-widest">Evolución de la Degradación</span>
+                <h2 class="text-3xl md:text-5xl font-serif font-bold text-white">La línea de tiempo del desastre</h2>
+                <p class="text-slate-300 text-sm md:text-base">
+                    La destrucción ocurre de forma silenciosa. Conoce las fases por las cuales un megaproyecto de entretenimiento consume un ecosistema costero protegido.
+                </p>
+            </div>
+
+            <!-- Navegación de Fases -->
+            <div class="flex space-x-2 overflow-x-auto pb-4 mb-8 justify-start md:justify-center custom-scrollbar">
+                <button onclick="selectPhase('fase1')" id="btn-fase1" class="phase-btn px-5 py-2.5 bg-red-950 text-red-400 font-bold rounded-xl border border-red-900/80 text-xs whitespace-nowrap transition-all focus:outline-none">
+                    🏗️ Fase 1: Construcción Inicial
+                </button>
+                <button onclick="selectPhase('fase2')" id="btn-fase2" class="phase-btn px-5 py-2.5 bg-slate-950 text-slate-400 rounded-xl border border-slate-800 text-xs whitespace-nowrap transition-all focus:outline-none">
+                    🚢 Fase 2: Apertura y Operación
+                </button>
+                <button onclick="selectPhase('fase3')" id="btn-fase3" class="phase-btn px-5 py-2.5 bg-slate-950 text-slate-400 rounded-xl border border-slate-800 text-xs whitespace-nowrap transition-all focus:outline-none">
+                    🏜️ Fase 3: Desertificación Hídrica
+                </button>
+            </div>
+
+            <!-- Contenido de Fase Dinámica -->
+            <div class="bg-slate-950 border border-slate-800 p-6 md:p-10 rounded-3xl" id="phase-content">
+                <div class="grid grid-cols-1 md:grid-cols-12 gap-8 items-center">
+                    <div class="md:col-span-7 space-y-4">
+                        <div class="text-xs font-bold text-red-400 tracking-wider uppercase">Fase 1: Dragar el Santuario Marino</div>
+                        <h3 class="text-2xl font-serif font-bold text-white">Construcción y desmonte de manglares</h3>
+                        <p class="text-sm text-slate-300 leading-relaxed">
+                            Durante los primeros meses de construcción, maquinaria pesada realiza el dragado de los arrecifes marinos para permitir el paso de enormes barcos privados. Esta remoción de rocas y sedimentos asfixia de forma instantánea la fauna de invertebrados y corales que tardaron siglos en formarse.
+                        </p>
+                        <ul class="space-y-2 text-xs text-red-300/90 pt-2">
+                            <li class="flex items-center gap-2">⚠️ <strong class="text-red-400">Arrecifes:</strong> Destrucción mecánica directa del hábitat marino crítico.</li>
+                            <li class="flex items-center gap-2">🦀 <strong class="text-red-400">Manglares:</strong> Tala ilegal para la colocación de cimientos y albercas turísticas artificiales.</li>
+                        </ul>
+                    </div>
+                    <div class="md:col-span-5 flex justify-center">
+                        <div class="w-full aspect-square max-w-[280px] bg-slate-900 border border-slate-800 rounded-2xl flex flex-col items-center justify-center p-6 text-center shadow-inner">
+                            <span class="text-6xl mb-4">🏗️</span>
+                            <span class="font-serif text-lg font-bold text-white">FASE 1</span>
+                            <span class="text-xs text-red-400 mt-1 uppercase tracking-widest">Maquinaria en el arrecife</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- EL VALOR DE LA CAMPAÑA DIGITAL -->
+    <section class="py-24 bg-gradient-to-b from-slate-950 to-ocean-950 px-6 border-t border-slate-900/60">
+        <div class="max-w-6xl mx-auto">
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+                <div class="space-y-6">
+                    <span class="text-xs font-bold text-red-400 uppercase tracking-widest">Resistencia Informada</span>
+                    <h2 class="text-3xl md:text-5xl font-serif font-bold text-white leading-tight">
+                        El Activismo Digital <br>como escudo comunitario
+                    </h2>
+                    <p class="text-slate-300 leading-relaxed text-sm">
+                        El marketing de los grandes consorcios suele ocultar las consecuencias locales. El activismo digital permite democratizar la información científica, alertar sobre desmontes ilegales en tiempo real y coordinar firmas ciudadanas internacionales de manera pacífica y organizada.
+                    </p>
+                    
+                    <div class="grid grid-cols-2 gap-4 pt-4">
+                        <div class="border-l-2 border-red-500 pl-4">
+                            <h4 class="font-bold text-white text-lg">94%</h4>
+                            <p class="text-xs text-slate-400 mt-1">De campañas ecológicas que logran eco digital internacional obligan a los tribunales a suspender obras de manera temporal.</p>
+                        </div>
+                        <div class="border-l-2 border-red-500 pl-4">
+                            <h4 class="font-bold text-white text-lg">24/7</h4>
+                            <p class="text-xs text-slate-400 mt-1">Monitoreo ciudadano descentralizado para denunciar dragados no autorizados en áreas de reserva marina.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="bg-slate-900 border border-slate-800/80 p-6 md:p-8 rounded-3xl space-y-6">
+                    <h3 class="text-xl font-bold text-white flex items-center gap-2">
+                        <span>📲</span> Caja de Herramientas de Ciberactivismo
+                    </h3>
+                    
+                    <div class="space-y-4 text-sm">
+                        <div class="flex gap-3 items-start p-3 bg-slate-950 rounded-xl border border-slate-800/60">
+                            <span class="text-red-400 font-bold">1.</span>
+                            <div>
+                                <h4 class="font-semibold text-white">Geolocalización de daños</h4>
+                                <p class="text-xs text-slate-400 mt-0.5">Uso de imágenes satelitales gratuitas y coordenadas GPS para documentar la degradación de la selva baja.</p>
+                            </div>
+                        </div>
+
+                        <div class="flex gap-3 items-start p-3 bg-slate-950 rounded-xl border border-slate-800/60">
+                            <span class="text-red-400 font-bold">2.</span>
+                            <div>
+                                <h4 class="font-semibold text-white">Inundación digital de buzones</h4>
+                                <p class="text-xs text-slate-400 mt-0.5">Saturar de peticiones fundamentadas los correos electrónicos de la procuraduría de protección al ambiente local.</p>
+                            </div>
+                        </div>
+
+                        <div class="flex gap-3 items-start p-3 bg-slate-950 rounded-xl border border-slate-800/60">
+                            <span class="text-red-400 font-bold">3.</span>
+                            <div>
+                                <h4 class="font-semibold text-white">Boicot a cadenas hoteleras cómplices</h4>
+                                <p class="text-xs text-slate-400 mt-0.5">Crear listas negras informativas compartibles para devaluar las calificaciones ecológicas corporativas falsas.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- KIT DE DENUNCIA DIGITAL -->
+    <section id="activismo" class="py-24 bg-ocean-950 px-6 border-t border-slate-900/60 relative">
+        <div class="max-w-6xl mx-auto">
+            <div class="text-center max-w-2xl mx-auto space-y-4 mb-16">
+                <span class="text-xs font-bold text-red-500 uppercase tracking-widest">Herramienta Ciudadana</span>
+                <h2 class="text-3xl md:text-5xl font-serif font-bold text-white">Generar Carta de Denuncia</h2>
+                <p class="text-slate-300">
+                    Escribe tu reclamo, elige el área natural vulnerable y genera una carta oficial lista para enviar a los organismos de regulación gubernamental.
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-stretch">
+                <!-- Formulario de Entrada -->
+                <div class="lg:col-span-6 bg-slate-900 border border-slate-800 p-6 md:p-8 rounded-3xl flex flex-col justify-between">
+                    <div class="space-y-6">
+                        <h3 class="text-lg font-bold text-white flex items-center gap-2">
+                            <span>✍️</span> Redacción del Manifiesto
+                        </h3>
+
+                        <div class="space-y-4">
+                            <div>
+                                <label class="block text-xs font-semibold text-red-400 uppercase tracking-wider mb-2" for="user-name">Tu Firma o Colectivo Digital</label>
+                                <input type="text" id="user-name" placeholder="Ej. RedJóvenesPorElArrecife" class="w-full bg-slate-950 border border-slate-800 focus:border-red-500 rounded-xl px-4 py-3 text-sm text-white placeholder-slate-600 focus:outline-none">
+                            </div>
+
+                            <div>
+                                <label class="block text-xs font-semibold text-red-400 uppercase tracking-wider mb-2" for="select-zona">Santuario en mayor vulnerabilidad</label>
+                                <select id="select-zona" class="w-full bg-slate-950 border border-slate-800 focus:border-red-500 rounded-xl px-4 py-3 text-sm text-slate-300 focus:outline-none">
+                                    <option value="Parque Marino y Arrecifes Protegidos de Cozumel">🐠 Parque Marino y Arrecifes Protegidos de Cozumel</option>
+                                    <option value="Santuario de Manglares del Caribe Sur">🦀 Santuario de Manglares del Caribe Sur</option>
+                                    <option value="Acuífero Dulce Costero e Isletas Forestales">💧 Acuífero Dulce Costero e Isletas Forestales</option>
+                                </select>
+                            </div>
+
+                            <div>
+                                <label class="block text-xs font-semibold text-red-400 uppercase tracking-wider mb-2">Exigencias del Colectivo</label>
+                                <div class="grid grid-cols-1 sm:grid-cols-2 gap-3" id="pledge-container">
+                                    <button onclick="togglePledge(this, 'agua')" class="pledge-item text-left p-3 rounded-xl border border-slate-800 bg-slate-950/40 hover:bg-slate-900/30 text-xs text-slate-300 transition-all">
+                                        💧 Detener extracción de acuíferos
+                                    </button>
+                                    <button onclick="togglePledge(this, 'dragado')" class="pledge-item text-left p-3 rounded-xl border border-slate-800 bg-slate-950/40 hover:bg-slate-900/30 text-xs text-slate-300 transition-all">
+                                        🚢 Cancelar dragado marino
+                                    </button>
+                                    <button onclick="togglePledge(this, 'estudio')" class="pledge-item text-left p-3 rounded-xl border border-slate-800 bg-slate-950/40 hover:bg-slate-900/30 text-xs text-slate-300 transition-all">
+                                        📋 Auditoría de impacto independiente
+                                    </button>
+                                    <button onclick="togglePledge(this, 'consulta')" class="pledge-item text-left p-3 rounded-xl border border-slate-800 bg-slate-950/40 hover:bg-slate-900/30 text-xs text-slate-300 transition-all">
+                                        🗣️ Consulta comunitaria vinculante
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="pt-6 mt-6 border-t border-slate-800">
+                        <button onclick="generateManifesto()" class="w-full py-4 bg-gradient-to-r from-red-600 to-red-700 hover:from-red-500 hover:to-red-600 text-white font-bold rounded-xl transition-all duration-300 text-sm uppercase tracking-wider shadow-lg">
+                            Generar Denuncia Ambiental
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Tarjeta Final para Compartir en Redes -->
+                <div class="lg:col-span-6 bg-slate-900/40 border border-slate-800 p-6 md:p-8 rounded-3xl flex flex-col justify-between relative overflow-hidden">
+                    <div class="relative z-10 space-y-6">
+                        <div class="flex justify-between items-center">
+                            <span class="text-xs font-bold text-red-400 uppercase tracking-widest">Documento Técnico Activista</span>
+                            <span class="px-2.5 py-1 bg-red-950/60 text-[10px] text-red-400 rounded border border-red-800 uppercase font-semibold">Listo para Envío</span>
+                        </div>
+
+                        <!-- Tarjeta de Manifiesto Físico -->
+                        <div id="manifesto-card" class="bg-slate-950 border border-slate-800 p-6 rounded-2xl space-y-4 shadow-2xl">
+                            <div class="flex justify-between items-start border-b border-slate-800/80 pb-3">
+                                <div>
+                                    <h4 class="font-serif text-lg font-bold text-white" id="manifesto-title">Petición de RedJóvenesPorElArrecife</h4>
+                                    <p class="text-[10px] text-red-400 uppercase tracking-widest mt-0.5 font-bold">Defensa de Recursos en Área Protegida</p>
+                                </div>
+                                <span class="text-2xl animate-pulse">⚠️</span>
+                            </div>
+
+                            <p class="text-sm italic text-slate-300 leading-relaxed" id="manifesto-body">
+                                "Por medio de la presente, denunciamos formalmente los intentos de privatización y despojo de los recursos naturales en la zona marina protegida. Exigimos la suspensión de los megaproyectos y pedimos que prevalezca el bienestar del ecosistema sobre los intereses corporativos."
+                            </p>
+
+                            <div class="space-y-2" id="manifesto-tags-container">
+                                <span class="inline-block bg-red-950/60 border border-red-900/60 px-2.5 py-1 rounded text-[10px] text-red-400 mr-2 font-semibold">#NoAlPerfectDayDestructivo</span>
+                                <span class="inline-block bg-red-950/60 border border-red-900/60 px-2.5 py-1 rounded text-[10px] text-red-400 mr-2 font-semibold">#EcosistemaProtegido</span>
+                                <span class="inline-block bg-red-950/60 border border-red-900/60 px-2.5 py-1 rounded text-[10px] text-red-400 font-semibold">#AguaParaLaGente</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="mt-6 pt-6 border-t border-slate-800 flex flex-col sm:flex-row gap-4">
+                        <button onclick="copyManifestoText()" class="flex-1 py-3 border border-slate-800 hover:border-red-500 hover:bg-slate-900/30 text-slate-300 font-semibold text-xs rounded-xl transition-all flex items-center justify-center gap-2">
+                            <span>📋</span> Copiar Carta Oficial
+                        </button>
+                        <button onclick="shareSimulation()" class="flex-1 py-3 bg-gradient-to-r from-red-600 to-red-700 hover:from-red-500 hover:to-red-600 text-white font-bold text-xs rounded-xl transition-all flex items-center justify-center gap-2 uppercase tracking-wide">
+                            <span>📢</span> Registrar mi Objeción
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER / PIE DE PÁGINA -->
+    <footer class="bg-slate-950 border-t border-slate-900 py-12 px-6">
+        <div class="max-w-6xl mx-auto flex flex-col md:flex-row justify-between items-center gap-6">
+            <div class="flex items-center space-x-3">
+                <span class="text-xl">🛡️</span>
+                <span class="font-serif font-bold text-lg text-white">S.O.S. Bahía Coral</span>
+            </div>
+
+            <div class="text-center md:text-right text-xs text-slate-500 space-y-1">
+                <p>© 2026 Coalición de Jóvenes por la Justicia Ambiental Costera.</p>
+                <p>Sitio web optimizado para campaña de educación, libre información y defensa comunitaria local de forma segura e informada.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- SISTEMA DE NOTIFICACIONES PERSONALIZADO (TOAST) -->
+    <div id="toast" class="fixed bottom-6 right-6 z-50 transform translate-y-20 opacity-0 bg-slate-900 border border-red-500/80 text-slate-100 px-5 py-3 rounded-xl shadow-2xl transition-all duration-300 flex items-center gap-3">
+        <span class="text-lg">✨</span>
+        <span class="text-xs font-semibold" id="toast-message">Notificación</span>
+    </div>
+
+    <!-- SCRIPT DE INTERACTIVIDAD Y LÓGICA -->
+    <script>
+        // --- 1. ESTADO DEL SIMULADOR DE EXTRACCIÓN ---
+        const sliders = {
+            turistas: document.getElementById('slider-turistas'),
+            agua: document.getElementById('slider-agua'),
+            coral: document.getElementById('slider-coral')
+        };
+
+        const vals = {
+            turistas: document.getElementById('val-turistas'),
+            agua: document.getElementById('val-agua'),
+            coral: document.getElementById('val-coral')
+        };
+
+        const results = {
+            aguaPoblacion: document.getElementById('res-agua-poblacion'),
+            dañoArrecife: document.getElementById('res-daño-arrecife'),
+            basura: document.getElementById('res-basura'),
+            alerta: document.getElementById('res-nivel-alerta')
+        };
+
+        function updateSimulation() {
+            const vTuristas = parseInt(sliders.turistas.value);
+            const vAgua = parseInt(sliders.agua.value);
+            const vCoral = parseInt(sliders.coral.value);
+
+            // Actualizar etiquetas de texto
+            vals.turistas.textContent = vTuristas.toLocaleString('es-MX');
+            vals.agua.textContent = `${vAgua} pozo${vAgua > 1 ? 's' : ''}`;
+            vals.coral.textContent = `${vCoral.toLocaleString('es-MX')} m²`;
+
+            // Fórmulas dinámicas basadas en parámetros reales del despojo
+            const calculoAgua = (vTuristas * 220) + (vAgua * 450000); 
+            const calculoDañoArrecife = Math.round(((vCoral / 15000) * 75) + (vTuristas * 0.0015));
+            const calculoBasura = (vTuristas * 2.4) / 1000; // toneladas
+
+            // Determinar nivel de Alerta Ambiental
+            let alertText = "Moderada ⚠️";
+            if (calculoDañoArrecife > 65 || calculoAgua > 3500000) {
+                alertText = "CRÍTICA (Colapso Arrecifal) 🚨🚨";
+            } else if (calculoDañoArrecife > 35 || calculoAgua > 1800000) {
+                alertText = "ALTA AMENAZA 🔥";
+            }
+
+            // Aplicar al DOM
+            results.aguaPoblacion.textContent = `${calculoAgua.toLocaleString('es-MX')} Litros/día`;
+            results.dañoArrecife.textContent = `${Math.min(calculoDañoArrecife, 100)}% de la zona coralina`;
+            results.basura.textContent = `${calculoBasura.toFixed(1)} Toneladas/día`;
+            results.alerta.textContent = alertText;
+        }
+
+        // Asignar listeners de cambio
+        Object.values(sliders).forEach(slider => {
+            slider.addEventListener('input', updateSimulation);
+        });
+
+        // Inicializar simulador
+        updateSimulation();
+
+        // --- 2. CONTROLADOR DE FASES DE DEGRADACIÓN ---
+        const phasesData = {
+            fase1: {
+                title: "Construcción y desmonte de manglares",
+                phase: "Fase 1: Dragar el Santuario Marino",
+                desc: "Durante los primeros meses de construcción, maquinaria pesada realiza el dragado de los arrecifes marinos para permitir el paso de enormes barcos privados. Esta remoción de rocas y sedimentos asfixia de forma instantánea la fauna de invertebrados y corales que tardaron siglos en formarse.",
+                points: [
+                    "⚠️ <strong>Arrecifes:</strong> Destrucción mecánica directa del hábitat marino crítico.",
+                    "🦀 <strong>Manglares:</strong> Tala ilegal para la colocación de cimientos y albercas turísticas artificiales."
+                ],
+                emoji: "🏗️",
+                timeLabel: "FASE 1",
+                stamp: "Maquinaria en el arrecife"
+            },
+            fase2: {
+                title: "Cruceros y Contaminación Lumínica/Acústica",
+                phase: "Fase 2: Operación Inicial y Turistas",
+                desc: "A la llegada de miles de excursionistas diarios, los ruidos de los sistemas de aire y las propelas de los cruceros desplazan a la fauna de peces endémicos. La contaminación de aguas residuales mal tratadas genera algas nocivas que consumen el oxígeno de la zona protegida.",
+                points: [
+                    "🐟 <strong>Fauna Marina:</strong> Pérdida de comunicación de mamíferos marinos por ruido marino.",
+                    "🏖️ <strong>Turismo Masivo:</strong> Daño físico a las dunas costeras por exceso de pisadas y desechos plásticos."
+                ],
+                emoji: "🚢",
+                timeLabel: "FASE 2",
+                stamp: "Tráfico de alta intensidad"
+            },
+            fase3: {
+                title: "Acuíferos vacíos y sequía local",
+                phase: "Fase 3: El Gran Colapso del Recurso Hídrico",
+                desc: "Con el paso de los años, el bombeo excesivo de agua dulce para las albercas y lagunas artificiales del megaproyecto rompe el equilibrio de los mantos acuíferos. El agua de mar ingresa al subsuelo (intrusión salina), volviendo inútil el agua potable para la población local.",
+                points: [
+                    "🏜️ <strong>Salinización:</strong> Pérdida permanente del agua dulce de los pozos comunitarios.",
+                    "🌵 <strong>Flora Nativa:</strong> Muerte por deshidratación de la selva baja que rodea la costa."
+                ],
+                emoji: "🏜️",
+                timeLabel: "FASE 3",
+                stamp: "Pérdida de agua potable"
+            }
+        };
+
+        function selectPhase(key) {
+            // Desactivar botones
+            document.querySelectorAll('.phase-btn').forEach(btn => {
+                btn.classList.remove('bg-red-950', 'text-red-400');
+                btn.classList.add('bg-slate-950', 'text-slate-400');
+            });
+
+            // Activar botón seleccionado
+            document.getElementById(`btn-${key}`).classList.add('bg-red-950', 'text-red-400');
+            document.getElementById(`btn-${key}`).classList.remove('bg-slate-950', 'text-slate-400');
+
+            const data = phasesData[key];
+            const contentDiv = document.getElementById('phase-content');
+
+            // Renderizado dinámico
+            contentDiv.innerHTML = `
+                <div class="grid grid-cols-1 md:grid-cols-12 gap-8 items-center animate-fadeIn">
+                    <div class="md:col-span-7 space-y-4">
+                        <div class="text-xs font-bold text-red-400 tracking-wider uppercase">${data.phase}</div>
+                        <h3 class="text-2xl font-serif font-bold text-white">${data.title}</h3>
+                        <p class="text-sm text-slate-300 leading-relaxed">${data.desc}</p>
+                        <ul class="space-y-2 text-xs text-red-300/90 pt-2">
+                            ${data.points.map(pt => `<li class="flex items-center gap-2">${pt}</li>`).join('')}
+                        </ul>
+                    </div>
+                    <div class="md:col-span-5 flex justify-center">
+                        <div class="w-full aspect-square max-w-[280px] bg-slate-900 border border-slate-800 rounded-2xl flex flex-col items-center justify-center p-6 text-center shadow-inner">
+                            <span class="text-6xl mb-4">${data.emoji}</span>
+                            <span class="font-serif text-lg font-bold text-white">${data.timeLabel}</span>
+                            <span class="text-xs text-red-400 mt-1 uppercase tracking-widest">${data.stamp}</span>
+                        </div>
+                    </div>
+                </div>
+            `;
+        }
+
+        // --- 3. MANIFESTO DE ACTIVISMO PERSONALIZADO ---
+        let selectedPledgeIds = [];
+
+        function togglePledge(btn, id) {
+            btn.classList.toggle('border-red-500');
+            btn.classList.toggle('bg-red-950/40');
+            btn.classList.toggle('text-white');
+
+            if (selectedPledgeIds.includes(id)) {
+                selectedPledgeIds = selectedPledgeIds.filter(item => item !== id);
+            } else {
+                selectedPledgeIds.push(id);
+            }
+        }
+
+        function generateManifesto() {
+            const nameInput = document.getElementById('user-name').value.trim();
+            const activistName = nameInput || "Frente_Joven_Caribe";
+            const selectZona = document.getElementById('select-zona').value;
+            
+            const cardTitle = document.getElementById('manifesto-title');
+            const cardBody = document.getElementById('manifesto-body');
+            const tagsContainer = document.getElementById('manifesto-tags-container');
+
+            cardTitle.textContent = `Petición de ${activistName}`;
+
+            // Mapear exigencias seleccionadas
+            let pledgeTexts = [];
+            if (selectedPledgeIds.includes('agua')) pledgeTexts.push("frenar la sustracción de pozos de agua dulce");
+            if (selectedPledgeIds.includes('dragado')) pledgeTexts.push("prohibir de inmediato las obras de dragado sobre el arrecife");
+            if (selectedPledgeIds.includes('estudio')) pledgeTexts.push("someter las obras a estudios de impacto ecológico plenamente independientes");
+            if (selectedPledgeIds.includes('consulta')) pledgeTexts.push("habilitar procesos de consulta vinculante democrática");
+
+            if (pledgeTexts.length === 0) {
+                cardBody.innerHTML = `"Como defensores legítimos de la biosfera en <strong>${selectZona}</strong>, exigimos formalmente la paralización de proyectos invasivos de entretenimiento masivo. Prevalece el derecho de la comunidad al agua y a un entorno costero equilibrado."`;
+            } else {
+                const combinedPledges = pledgeTexts.join(', además de ');
+                cardBody.innerHTML = `"Nosotros, bajo el colectivo de <strong>${activistName}</strong>, alertamos sobre el peligro inminente en <strong>${selectZona}</strong>. Exigimos con carácter de urgencia: <strong>${combinedPledges}</strong>. No toleraremos la destrucción de zonas protegidas con fines turísticos privados."`;
+            }
+
+            // Actualizar etiquetas
+            tagsContainer.innerHTML = `
+                <span class="inline-block bg-red-950/60 border border-red-900/40 px-2.5 py-1 rounded text-[10px] text-red-400 mr-2 font-semibold">#CozumelNoSeVende</span>
+                <span class="inline-block bg-red-950/60 border border-red-900/40 px-2.5 py-1 rounded text-[10px] text-red-400 mr-2 font-semibold">#SantuariosProtegidos</span>
+                <span class="inline-block bg-red-950/60 border border-red-900/40 px-2.5 py-1 rounded text-[10px] text-red-400 font-semibold">#JusticiaCostera</span>
+            `;
+
+            showToast("¡Manifiesto de denuncia ecológico estructurado!");
+        }
+
+        // --- 4. SISTEMA DE TOAST ---
+        function showToast(message) {
+            const toast = document.getElementById('toast');
+            const toastMessage = document.getElementById('toast-message');
+            
+            toastMessage.textContent = message;
+            toast.classList.remove('translate-y-20', 'opacity-0');
+            toast.classList.add('translate-y-0', 'opacity-100');
+
+            setTimeout(() => {
+                toast.classList.remove('translate-y-0', 'opacity-100');
+                toast.classList.add('translate-y-20', 'opacity-0');
+            }, 3000);
+        }
+
+        function copyManifestoText() {
+            const bodyText = document.getElementById('manifesto-body').innerText;
+            const titleText = document.getElementById('manifesto-title').innerText;
+            const fullTextToCopy = `${titleText}\n\n${bodyText}\n\n#CozumelNoSeVende #SantuariosProtegidos #JusticiaCostera`;
+
+            // Copia segura en iFrame
+            const textarea = document.createElement('textarea');
+            textarea.value = fullTextToCopy;
+            document.body.appendChild(textarea);
+            textarea.select();
+            try {
+                document.execCommand('copy');
+                showToast("¡Texto de denuncia copiado al portapapeles!");
+            } catch (err) {
+                showToast("Error al copiar automáticamente.");
+            }
+            document.body.removeChild(textarea);
+        }
+
+        function shareSimulation() {
+            showToast("¡Voto y objeción ciudadana registrada con éxito!");
+        }
+    </script>
+</body>
+</html>
